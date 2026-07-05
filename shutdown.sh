@@ -34,7 +34,26 @@ if [ -f "server.pid" ]; then
     fi
     rm server.pid
 else
-    echo "⚠️ No running server PID file found."
+    echo "⚠️ No running backend server PID file found."
+fi
+
+# Frontend shutdown
+if [ -f "frontend/frontend.pid" ]; then
+    FPID=$(cat frontend/frontend.pid)
+    if ps -p "$FPID" > /dev/null; then
+        echo "Found running frontend server with PID $FPID. Terminating..."
+        kill "$FPID"
+        sleep 2
+        if ps -p "$FPID" > /dev/null; then
+            kill -9 "$FPID"
+        fi
+        echo "✅ Frontend server stopped successfully."
+    else
+        echo "⚠️ PID file found, but frontend process $FPID is not running."
+    fi
+    rm frontend/frontend.pid
+else
+    echo "⚠️ No running frontend server PID file found."
 fi
 
 echo "=================================================="

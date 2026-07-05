@@ -29,7 +29,13 @@ echo "Upgrading pip..."
 pip install --upgrade pip
 
 echo "Installing required Python dependencies..."
-pip install -r requirements.txt
+pip install -r backend/requirements.txt
+
+# 2.5 Frontend Setup
+echo "Setting up Frontend..."
+cd frontend
+npm install serve
+cd ..
 
 # 3. Server Startup
 echo "Starting backend web server in the background..."
@@ -45,15 +51,24 @@ if [ -f "server.pid" ]; then
 fi
 
 # Run main module in the background
-nohup python3 -m src.main > backend.log 2>&1 &
+export PYTHONPATH=. 
+nohup python3 -m backend.api.app > backend.log 2>&1 &
 NEW_PID=$!
 echo $NEW_PID > server.pid
 
+echo "Starting frontend server in the background..."
+cd frontend
+nohup npm start > frontend.log 2>&1 &
+FRONTEND_PID=$!
+echo $FRONTEND_PID > frontend.pid
+cd ..
+
 echo "=================================================="
 echo "✅ Setup and Startup complete!"
-echo "Server is running in background with PID: $NEW_PID"
-echo "Log file: backend.log"
+echo "Backend Server is running in background with PID: $NEW_PID"
+echo "Frontend Server is running in background with PID: $FRONTEND_PID"
+echo "Log files: backend.log, frontend/frontend.log"
 echo "--------------------------------------------------"
 echo "🌐 Open your browser and navigate to:"
-echo "   http://<YOUR_IP_ADDRESS>:8004"
+echo "   http://<YOUR_IP_ADDRESS>:3000"
 echo "=================================================="
