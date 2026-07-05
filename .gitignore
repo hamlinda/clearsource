@@ -19,3 +19,7 @@ __pycache__/
 # OS Files
 .DS_Store
 Thumbs.db
+
+# logs and config files
+backend.log
+servier.pid
