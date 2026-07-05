@@ -1,0 +1,6 @@
+document_id,filename,overall_plagiarism_score,status,total_chunks,plagiarized_chunks
+02ef5a4c-298c-46dc-8d07-21788a50889e,Les Misérables is a French epic his.txt,0.0,clean,2,0
+
+source_title,source_url,max_similarity,match_count
+
+match_index,chunk_id,similarity_score,source_title,source_url,matched_text

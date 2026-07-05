@@ -1,0 +1,6 @@
+document_id,filename,overall_plagiarism_score,status,total_chunks,plagiarized_chunks
+500ab92e-0aa1-4297-9583-6038362b863a,lesmis.txt,0.0,clean,4,0
+
+source_title,source_url,max_similarity,match_count
+
+match_index,chunk_id,similarity_score,source_title,source_url,matched_text

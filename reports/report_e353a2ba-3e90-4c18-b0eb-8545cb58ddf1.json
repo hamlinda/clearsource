@@ -1,0 +1,10 @@
+{
+  "document_id": "e353a2ba-3e90-4c18-b0eb-8545cb58ddf1",
+  "filename": "test_doc.txt",
+  "overall_plagiarism_score": 0.0,
+  "status": "clean",
+  "total_chunks": 1,
+  "plagiarized_chunks": 0,
+  "sources": [],
+  "detailed_matches": []
+}

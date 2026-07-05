@@ -1,0 +1,6 @@
+document_id,filename,overall_plagiarism_score,status,total_chunks,plagiarized_chunks
+e353a2ba-3e90-4c18-b0eb-8545cb58ddf1,test_doc.txt,0.0,clean,1,0
+
+source_title,source_url,max_similarity,match_count
+
+match_index,chunk_id,similarity_score,source_title,source_url,matched_text

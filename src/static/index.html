@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Networked Plagiarism Detector</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+  <div class="app-container">
+    <header class="app-header">
+      <div class="logo-section">
+        <span class="logo-icon">🛡️</span>
+        <div class="logo-text">
+          <h1>Anti-Plagiarism Agent</h1>
+          <p class="subtitle">Multi-Agent Privacy-Preserving Web Verification</p>
+        </div>
+      </div>
+      <div class="system-status">
+        <div class="status-indicator">
+          <span class="pulse-dot green" id="ollama-status-dot"></span>
+          <span class="status-label">Ollama Backend</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="dashboard-grid">
+      <!-- Left Column: Controls & Uploads -->
+      <section class="panel control-panel">
+        <h2>Ingest Documents</h2>
+        <p class="section-desc">Upload document files (TXT, MD, PY, PDF, DOCX) to begin sequential multi-agent plagiarism scanning.</p>
+        
+        <label class="upload-dropzone" id="drop-zone" for="file-input">
+          <span class="upload-icon">📤</span>
+          <p>Drag & Drop files here or click to browse</p>
+          <span class="file-limits">Maximum file size: 10MB</span>
+        </label>
+        <input type="file" id="file-input" multiple accept=".txt,.md,.py,.json,.csv,.pdf,.docx" style="display: none;">
+
+        <div class="job-list-section">
+          <h3>Active & Historical Jobs</h3>
+          <div class="jobs-container" id="jobs-list">
+            <!-- Jobs will be populated here -->
+            <p class="empty-text">No files uploaded yet.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column: Details, Live Logs & Reports -->
+      <section class="panel details-panel">
+        <div class="tabs-header">
+          <button class="tab-btn active" id="tab-logs">Live Execution Log</button>
+          <button class="tab-btn" id="tab-report" disabled>Similarity Report</button>
+        </div>
+
+        <div class="tab-content" id="logs-view">
+          <div class="logs-header">
+            <h3>Multi-Agent Progress Tracer</h3>
+            <span class="job-id-label" id="current-job-id">Select a job to view trace</span>
+          </div>
+          <div class="terminal-box" id="logs-terminal">
+            <div class="term-line system-msg">Welcome to Plagiarism Detection Terminal. Upload a document or select an active job on the left to trace real-time agent output.</div>
+          </div>
+        </div>
+
+        <div class="tab-content hidden" id="report-view">
+          <div class="report-header">
+            <div class="report-meta">
+              <h3 id="report-title">document_name.txt</h3>
+              <div class="report-stats">
+                <span class="badge" id="report-chunks-count">Chunks: 0</span>
+                <span class="badge" id="report-matches-count">Matches: 0</span>
+              </div>
+            </div>
+            <div class="report-scores">
+              <div class="score-circle" id="report-score-circle">
+                <span class="score-value" id="report-score-value">0%</span>
+                <span class="score-label">plagiarism</span>
+              </div>
+              <div class="score-circle ai-circle" id="report-ai-circle">
+                <span class="score-value" id="report-ai-value">0%</span>
+                <span class="score-label">ai generated</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="report-body">
+            <div class="report-status-banner" id="report-status-banner">
+              <strong>Risk Classification:</strong> <span id="report-risk-status">CLEAN</span>
+            </div>
+
+            <div class="report-section">
+              <h4>Identified Sources</h4>
+              <div class="table-wrapper">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Title</th>
+                      <th>URL</th>
+                      <th>Max Similarity</th>
+                      <th>Match Count</th>
+                    </tr>
+                  </thead>
+                  <tbody id="report-sources-table">
+                    <!-- Loaded dynamically -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="report-section">
+              <h4>Detailed Matching Segments</h4>
+              <div class="matches-list" id="report-matches-list">
+                <!-- Loaded dynamically -->
+              </div>
+            </div>
+
+            <div class="report-downloads">
+              <h4>Export Report</h4>
+              <div class="export-buttons">
+                <button class="btn btn-secondary" id="download-json-btn">Download JSON</button>
+                <button class="btn btn-secondary" id="download-md-btn">Download Markdown</button>
+                <button class="btn btn-secondary" id="download-csv-btn">Download CSV</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

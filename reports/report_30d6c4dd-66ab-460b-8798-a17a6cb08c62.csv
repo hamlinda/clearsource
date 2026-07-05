@@ -1,0 +1,28 @@
+document_id,filename,overall_plagiarism_score,status,total_chunks,plagiarized_chunks
+30d6c4dd-66ab-460b-8798-a17a6cb08c62,Les Misérables is a French epic his.txt,90.0,high risk,2,2
+
+source_title,source_url,max_similarity,match_count
+Les Misérables - Wikipedia,https://en.m.wikipedia.org/wiki/Les_Misérables,95,1
+Les Misérables — Wikipédia,https://fr.m.wikipedia.org/wiki/Les_Misérables,95,1
+Les Misérables by Victor Hugo - Project Gutenberg,https://www.gutenberg.org/ebooks/135,95,1
+Jean Valjean - Wikipedia,https://en.wikipedia.org/wiki/Jean_Valjean,95,1
+Les Misérables Themes: Redemption - eNotes.com,https://www.enotes.com/topics/les-miserables/themes/redemption,85,2
+Love and Redemption Theme in Les Miserables | LitCharts,https://www.litcharts.com/lit/les-miserables/themes/love-and-redemption,85,2
+Law and Grace - Myron Houghton - Amazon.com,https://www.amazon.com/Law-Grace-Myron-Houghton/dp/1594029970,85,1
+God's Grace Shining through the Law (Beeke),https://heritagebooks.org/products/gods-grace-shining-through-law-beeke.html?srsltid=AfmBOooFzvxRtHOU-u_C-QsV-AhmUsW4tHO4zTmAMafMz63XGx4pw_Hk,75,1
+Architecture of Paris - Wikipedia,https://en.wikipedia.org/wiki/Architecture_of_Paris,75,1
+From Haussmann to the Olympics: The Ever-Evolving City of Paris,https://www.archdaily.com/1018153/from-haussmann-to-the-olympics-the-ever-evolving-city-of-paris,65,1
+
+match_index,chunk_id,similarity_score,source_title,source_url,matched_text
+1,0,95,Les Misérables - Wikipedia,https://en.m.wikipedia.org/wiki/Les_Misérables,"Les Misérables (/ leɪ ˌmɪzəˈrɑːb (əl), - blə /, [4] French: [le mizeʁabl] ⓘ) is a French epic historical novel by Victor Hugo, first published on 31 March 1862, that is considered one of the greatest novels of the 19th century."
+2,0,95,Les Misérables — Wikipédia,https://fr.m.wikipedia.org/wiki/Les_Misérables,"Les Misérables is a French epic historical novel by Victor Hugo, first published on 31 March 1862, that is considered one of the greatest novels of the 19th century. Les Misérables has been popularized through numerous adaptations for film, television, and the stage, including a musical. In the English-speaking world, the novel is usually referred to by its original French title. However, several alternatives have been used, including The Miserables, The Wretched, The Miserable Ones, The Poor Ones, The Wretched Poor, The Victims, and The Dispossessed."
+3,0,95,Les Misérables by Victor Hugo - Project Gutenberg,https://www.gutenberg.org/ebooks/135,"""Les Misérables"" by Victor Hugo is a French epic historical novel published in 1862. Beginning in 1815 and culminating in the 1832 June Rebellion in Paris, it follows ex-convict Jean Valjean's struggle for redemption."
+4,0,95,Jean Valjean - Wikipedia,https://en.wikipedia.org/wiki/Jean_Valjean,Jean Valjean ... Jean Valjean (French: [ʒɑ̃ val.ʒɑ̃]) is the protagonist of Victor Hugo 's 1862 novel Les Misérables. The story depicts the character's struggle to lead a normal life and redeem himself after serving a 19-year-long prison sentence for stealing bread to feed his sister's starving children and attempting to escape from prison.
+5,0,75,Les Misérables Themes: Redemption - eNotes.com,https://www.enotes.com/topics/les-miserables/themes/redemption,The theme of redemption is central to Les Misérables. Jean Valjean's journey from a hardened convict to a compassionate benefactor illustrates the transformative power of redemption.
+6,0,85,Love and Redemption Theme in Les Miserables | LitCharts,https://www.litcharts.com/lit/les-miserables/themes/love-and-redemption,"He ultimately sacrifices himself so that his adopted daughter Cosette might attain happiness with Marius, even as it devastates Valjean to “lose” her to the man she loves."
+7,1,85,Les Misérables Themes: Redemption - eNotes.com,https://www.enotes.com/topics/les-miserables/themes/redemption,The theme of redemption is central to Les Misérables. Jean Valjean's journey from a hardened convict to a compassionate benefactor illustrates the transformative power of redemption.
+8,1,85,Love and Redemption Theme in Les Miserables | LitCharts,https://www.litcharts.com/lit/les-miserables/themes/love-and-redemption,"Here Jean Valjean's life is, as is often the case, portrayed as being divided into several stages, beginning with the darkness of his life in the galleys, before the ""dawn"" of his redemption through the Bishop. Now this dawn is further divided into two parts: that of virtue and that of love."
+9,1,85,Law and Grace - Myron Houghton - Amazon.com,https://www.amazon.com/Law-Grace-Myron-Houghton/dp/1594029970,"Examining the nature of law and grace, the novel elaborates upon the history of France, the architecture and urban design of Paris, politics, moral philosophy, antimonarchism, justice, religion, and the types and nature of romantic and familial love."
+10,1,75,God's Grace Shining through the Law (Beeke),https://heritagebooks.org/products/gods-grace-shining-through-law-beeke.html?srsltid=AfmBOooFzvxRtHOU-u_C-QsV-AhmUsW4tHO4zTmAMafMz63XGx4pw_Hk,"Examining the nature of law and grace, the novel elaborates upon the history of France, the architecture and urban design of Paris, politics, moral philosophy, antimonarchism, justice, religion, and the types and nature of romantic and familial love."
+11,1,75,Architecture of Paris - Wikipedia,https://en.wikipedia.org/wiki/Architecture_of_Paris,"Examining the nature of law and grace, the novel elaborates upon the history of France, the architecture and urban design of Paris..."
+12,1,65,From Haussmann to the Olympics: The Ever-Evolving City of Paris,https://www.archdaily.com/1018153/from-haussmann-to-the-olympics-the-ever-evolving-city-of-paris,the novel elaborates upon the history of France

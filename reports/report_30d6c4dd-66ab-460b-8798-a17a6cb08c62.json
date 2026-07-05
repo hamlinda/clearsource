@@ -1,0 +1,187 @@
+{
+  "document_id": "30d6c4dd-66ab-460b-8798-a17a6cb08c62",
+  "filename": "Les Mis\u00e9rables is a French epic his.txt",
+  "overall_plagiarism_score": 90.0,
+  "status": "high risk",
+  "total_chunks": 2,
+  "plagiarized_chunks": 2,
+  "sources": [
+    {
+      "url": "https://en.m.wikipedia.org/wiki/Les_Mis\u00e9rables",
+      "title": "Les Mis\u00e9rables - Wikipedia",
+      "match_count": 1,
+      "max_similarity": 95,
+      "matched_segments": [
+        "Les Mis\u00e9rables (/ le\u026a \u02ccm\u026az\u0259\u02c8r\u0251\u02d0b (\u0259l), - bl\u0259 /, [4] French: [le mize\u0281abl] \u24d8) is a French epic historical novel by Victor Hugo, first published on 31 March 1862, that is considered one of the greatest novels of the 19th century."
+      ]
+    },
+    {
+      "url": "https://fr.m.wikipedia.org/wiki/Les_Mis\u00e9rables",
+      "title": "Les Mis\u00e9rables \u2014 Wikip\u00e9dia",
+      "match_count": 1,
+      "max_similarity": 95,
+      "matched_segments": [
+        "Les Mis\u00e9rables is a French epic historical novel by Victor Hugo, first published on 31 March 1862, that is considered one of the greatest novels of the 19th century. Les Mis\u00e9rables has been popularized through numerous adaptations for film, television, and the stage, including a musical. In the English-speaking world, the novel is usually referred to by its original French title. However, several alternatives have been used, including The Miserables, The Wretched, The Miserable Ones, The Poor Ones, The Wretched Poor, The Victims, and The Dispossessed."
+      ]
+    },
+    {
+      "url": "https://www.gutenberg.org/ebooks/135",
+      "title": "Les Mis\u00e9rables by Victor Hugo - Project Gutenberg",
+      "match_count": 1,
+      "max_similarity": 95,
+      "matched_segments": [
+        "\"Les Mis\u00e9rables\" by Victor Hugo is a French epic historical novel published in 1862. Beginning in 1815 and culminating in the 1832 June Rebellion in Paris, it follows ex-convict Jean Valjean's struggle for redemption."
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jean_Valjean",
+      "title": "Jean Valjean - Wikipedia",
+      "match_count": 1,
+      "max_similarity": 95,
+      "matched_segments": [
+        "Jean Valjean ... Jean Valjean (French: [\u0292\u0251\u0303 val.\u0292\u0251\u0303]) is the protagonist of Victor Hugo 's 1862 novel Les Mis\u00e9rables. The story depicts the character's struggle to lead a normal life and redeem himself after serving a 19-year-long prison sentence for stealing bread to feed his sister's starving children and attempting to escape from prison."
+      ]
+    },
+    {
+      "url": "https://www.enotes.com/topics/les-miserables/themes/redemption",
+      "title": "Les Mis\u00e9rables Themes: Redemption - eNotes.com",
+      "match_count": 2,
+      "max_similarity": 85,
+      "matched_segments": [
+        "The theme of redemption is central to Les Mis\u00e9rables. Jean Valjean's journey from a hardened convict to a compassionate benefactor illustrates the transformative power of redemption."
+      ]
+    },
+    {
+      "url": "https://www.litcharts.com/lit/les-miserables/themes/love-and-redemption",
+      "title": "Love and Redemption Theme in Les Miserables | LitCharts",
+      "match_count": 2,
+      "max_similarity": 85,
+      "matched_segments": [
+        "He ultimately sacrifices himself so that his adopted daughter Cosette might attain happiness with Marius, even as it devastates Valjean to \u201close\u201d her to the man she loves.",
+        "Here Jean Valjean's life is, as is often the case, portrayed as being divided into several stages, beginning with the darkness of his life in the galleys, before the \"dawn\" of his redemption through the Bishop. Now this dawn is further divided into two parts: that of virtue and that of love."
+      ]
+    },
+    {
+      "url": "https://www.amazon.com/Law-Grace-Myron-Houghton/dp/1594029970",
+      "title": "Law and Grace - Myron Houghton - Amazon.com",
+      "match_count": 1,
+      "max_similarity": 85,
+      "matched_segments": [
+        "Examining the nature of law and grace, the novel elaborates upon the history of France, the architecture and urban design of Paris, politics, moral philosophy, antimonarchism, justice, religion, and the types and nature of romantic and familial love."
+      ]
+    },
+    {
+      "url": "https://heritagebooks.org/products/gods-grace-shining-through-law-beeke.html?srsltid=AfmBOooFzvxRtHOU-u_C-QsV-AhmUsW4tHO4zTmAMafMz63XGx4pw_Hk",
+      "title": "God's Grace Shining through the Law (Beeke)",
+      "match_count": 1,
+      "max_similarity": 75,
+      "matched_segments": [
+        "Examining the nature of law and grace, the novel elaborates upon the history of France, the architecture and urban design of Paris, politics, moral philosophy, antimonarchism, justice, religion, and the types and nature of romantic and familial love."
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Architecture_of_Paris",
+      "title": "Architecture of Paris - Wikipedia",
+      "match_count": 1,
+      "max_similarity": 75,
+      "matched_segments": [
+        "Examining the nature of law and grace, the novel elaborates upon the history of France, the architecture and urban design of Paris..."
+      ]
+    },
+    {
+      "url": "https://www.archdaily.com/1018153/from-haussmann-to-the-olympics-the-ever-evolving-city-of-paris",
+      "title": "From Haussmann to the Olympics: The Ever-Evolving City of Paris",
+      "match_count": 1,
+      "max_similarity": 65,
+      "matched_segments": [
+        "the novel elaborates upon the history of France"
+      ]
+    }
+  ],
+  "detailed_matches": [
+    {
+      "chunk_id": 0,
+      "similarity_score": 95,
+      "matched_segment": "Les Mis\u00e9rables (/ le\u026a \u02ccm\u026az\u0259\u02c8r\u0251\u02d0b (\u0259l), - bl\u0259 /, [4] French: [le mize\u0281abl] \u24d8) is a French epic historical novel by Victor Hugo, first published on 31 March 1862, that is considered one of the greatest novels of the 19th century.",
+      "url": "https://en.m.wikipedia.org/wiki/Les_Mis\u00e9rables",
+      "title": "Les Mis\u00e9rables - Wikipedia"
+    },
+    {
+      "chunk_id": 0,
+      "similarity_score": 95,
+      "matched_segment": "Les Mis\u00e9rables is a French epic historical novel by Victor Hugo, first published on 31 March 1862, that is considered one of the greatest novels of the 19th century. Les Mis\u00e9rables has been popularized through numerous adaptations for film, television, and the stage, including a musical. In the English-speaking world, the novel is usually referred to by its original French title. However, several alternatives have been used, including The Miserables, The Wretched, The Miserable Ones, The Poor Ones, The Wretched Poor, The Victims, and The Dispossessed.",
+      "url": "https://fr.m.wikipedia.org/wiki/Les_Mis\u00e9rables",
+      "title": "Les Mis\u00e9rables \u2014 Wikip\u00e9dia"
+    },
+    {
+      "chunk_id": 0,
+      "similarity_score": 95,
+      "matched_segment": "\"Les Mis\u00e9rables\" by Victor Hugo is a French epic historical novel published in 1862. Beginning in 1815 and culminating in the 1832 June Rebellion in Paris, it follows ex-convict Jean Valjean's struggle for redemption.",
+      "url": "https://www.gutenberg.org/ebooks/135",
+      "title": "Les Mis\u00e9rables by Victor Hugo - Project Gutenberg"
+    },
+    {
+      "chunk_id": 0,
+      "similarity_score": 95,
+      "matched_segment": "Jean Valjean ... Jean Valjean (French: [\u0292\u0251\u0303 val.\u0292\u0251\u0303]) is the protagonist of Victor Hugo 's 1862 novel Les Mis\u00e9rables. The story depicts the character's struggle to lead a normal life and redeem himself after serving a 19-year-long prison sentence for stealing bread to feed his sister's starving children and attempting to escape from prison.",
+      "url": "https://en.wikipedia.org/wiki/Jean_Valjean",
+      "title": "Jean Valjean - Wikipedia"
+    },
+    {
+      "chunk_id": 0,
+      "similarity_score": 75,
+      "matched_segment": "The theme of redemption is central to Les Mis\u00e9rables. Jean Valjean's journey from a hardened convict to a compassionate benefactor illustrates the transformative power of redemption.",
+      "url": "https://www.enotes.com/topics/les-miserables/themes/redemption",
+      "title": "Les Mis\u00e9rables Themes: Redemption - eNotes.com"
+    },
+    {
+      "chunk_id": 0,
+      "similarity_score": 85,
+      "matched_segment": "He ultimately sacrifices himself so that his adopted daughter Cosette might attain happiness with Marius, even as it devastates Valjean to \u201close\u201d her to the man she loves.",
+      "url": "https://www.litcharts.com/lit/les-miserables/themes/love-and-redemption",
+      "title": "Love and Redemption Theme in Les Miserables | LitCharts"
+    },
+    {
+      "chunk_id": 1,
+      "similarity_score": 85,
+      "matched_segment": "The theme of redemption is central to Les Mis\u00e9rables. Jean Valjean's journey from a hardened convict to a compassionate benefactor illustrates the transformative power of redemption.",
+      "url": "https://www.enotes.com/topics/les-miserables/themes/redemption",
+      "title": "Les Mis\u00e9rables Themes: Redemption - eNotes.com"
+    },
+    {
+      "chunk_id": 1,
+      "similarity_score": 85,
+      "matched_segment": "Here Jean Valjean's life is, as is often the case, portrayed as being divided into several stages, beginning with the darkness of his life in the galleys, before the \"dawn\" of his redemption through the Bishop. Now this dawn is further divided into two parts: that of virtue and that of love.",
+      "url": "https://www.litcharts.com/lit/les-miserables/themes/love-and-redemption",
+      "title": "Love and Redemption Theme in Les Miserables | LitCharts"
+    },
+    {
+      "chunk_id": 1,
+      "similarity_score": 85,
+      "matched_segment": "Examining the nature of law and grace, the novel elaborates upon the history of France, the architecture and urban design of Paris, politics, moral philosophy, antimonarchism, justice, religion, and the types and nature of romantic and familial love.",
+      "url": "https://www.amazon.com/Law-Grace-Myron-Houghton/dp/1594029970",
+      "title": "Law and Grace - Myron Houghton - Amazon.com"
+    },
+    {
+      "chunk_id": 1,
+      "similarity_score": 75,
+      "matched_segment": "Examining the nature of law and grace, the novel elaborates upon the history of France, the architecture and urban design of Paris, politics, moral philosophy, antimonarchism, justice, religion, and the types and nature of romantic and familial love.",
+      "url": "https://heritagebooks.org/products/gods-grace-shining-through-law-beeke.html?srsltid=AfmBOooFzvxRtHOU-u_C-QsV-AhmUsW4tHO4zTmAMafMz63XGx4pw_Hk",
+      "title": "God's Grace Shining through the Law (Beeke)"
+    },
+    {
+      "chunk_id": 1,
+      "similarity_score": 75,
+      "matched_segment": "Examining the nature of law and grace, the novel elaborates upon the history of France, the architecture and urban design of Paris...",
+      "url": "https://en.wikipedia.org/wiki/Architecture_of_Paris",
+      "title": "Architecture of Paris - Wikipedia"
+    },
+    {
+      "chunk_id": 1,
+      "similarity_score": 65,
+      "matched_segment": "the novel elaborates upon the history of France",
+      "url": "https://www.archdaily.com/1018153/from-haussmann-to-the-olympics-the-ever-evolving-city-of-paris",
+      "title": "From Haussmann to the Olympics: The Ever-Evolving City of Paris"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+use_default_settings: true
+server:
+  secret_key: "super-secret-key-plagiarism-agent-searxng-unique-value"
+  bind_address: "0.0.0.0"
+search:
+  formats:
+    - html
+    - json

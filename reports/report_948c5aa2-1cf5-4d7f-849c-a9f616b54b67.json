@@ -1,0 +1,344 @@
+{
+  "document_id": "948c5aa2-1cf5-4d7f-849c-a9f616b54b67",
+  "filename": "lesmis.txt",
+  "overall_plagiarism_score": 91.25,
+  "status": "high risk",
+  "total_chunks": 4,
+  "plagiarized_chunks": 4,
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Les_Mis\u00e9rables",
+      "title": "Les Mis\u00e9rables - Wikipedia",
+      "match_count": 1,
+      "max_similarity": 75,
+      "matched_segments": [
+        "However, several alternatives have been used, including The Miserables, The Wretched, The Miserable Ones, The Poor Ones, The Wretched Poor, The Victims, and The ..."
+      ]
+    },
+    {
+      "url": "https://www.amazon.com/Miserables-Penguin-Classics-Victor-Hugo/dp/0140444300",
+      "title": "Les Miserables (Penguin Classics) - Amazon.com",
+      "match_count": 1,
+      "max_similarity": 85,
+      "matched_segments": [
+        "Les Mis\u00e9rables is a novel on an epic scale, moving ..."
+      ]
+    },
+    {
+      "url": "https://www.goodreads.com/en/book/show/24280.Les_Mis_rables",
+      "title": "Les Mis\u00e9rables by Victor Hugo | Goodreads",
+      "match_count": 1,
+      "max_similarity": 25,
+      "matched_segments": []
+    },
+    {
+      "url": "https://www.enotes.com/topics/les-miserables/questions/hubs/jean-valjeans-moral-transformation-and-redemption",
+      "title": "Jean Valjean's Moral Transformation and Redemption - eNotes.com",
+      "match_count": 1,
+      "max_similarity": 75,
+      "matched_segments": [
+        "Valjean\u2019s journey from a hardened criminal to a benevolent factory owner and guardian forms the emotional spine of the novel."
+      ]
+    },
+    {
+      "url": "https://prezi.com/p/irguchiimhz4/the-redemption-of-jean-valjean/",
+      "title": "The Redemption of Jean Valjean by mohammed kanou on Prezi",
+      "match_count": 1,
+      "max_similarity": 85,
+      "matched_segments": [
+        "Jean Valjean's transformation from a convicted criminal to a compassionate savior is a testament to the power of redemption and second chances."
+      ]
+    },
+    {
+      "url": "https://www.bartleby.com/essay/Jean-Valjean-Redemption-2653F90ABA459BC8",
+      "title": "Jean Valjean Redemption - 926 Words | Bartleby",
+      "match_count": 1,
+      "max_similarity": 95,
+      "matched_segments": [
+        "\"Jean Valjean shows the theme of redemption to multiple people, including Cosette, throughout Victor Hugo's book, Les Miserables, just like Cosette I have been saved by my father.\""
+      ]
+    },
+    {
+      "url": "https://www.wikiwand.com/EN/Javert",
+      "title": "Javert - Wikiwand",
+      "match_count": 1,
+      "max_similarity": 75,
+      "matched_segments": [
+        "\"Javert, no first name given in the source novel, is a fictional character and a main antagonist of Victor Hugo's 1862 novel Les Mis\u00e9rables.\""
+      ]
+    },
+    {
+      "url": "https://encyclopedia2.thefreedictionary.com/Inspector+Javert",
+      "title": "Inspector Javert | Article about Inspector Javert by The Free Dictionary",
+      "match_count": 1,
+      "max_similarity": 90,
+      "matched_segments": [
+        "coldhearted in his relentless pursuit of Valjean. See: Heartlessness personification of law\u2019s inexorableness; relentlessly tracks down Valjean."
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Jean_Valjean",
+      "title": "Jean Valjean - Wikipedia",
+      "match_count": 1,
+      "max_similarity": 85,
+      "matched_segments": [
+        "Valjean\u2019s journey from a hardened criminal to a benevolent factory owner and guardian forms the emotional spine of the novel. However, his quest for redemption is constantly thwarted by Inspector Javert, an unyielding embodiment of the law who views morality in absolute black-and-white terms. Their decades-long cat-and-mouse game serves as a brilliant philosophical exploration of grace versus legalism."
+      ]
+    },
+    {
+      "url": "https://www.enotes.com/topics/les-miserables/themes/redemption",
+      "title": "Les Mis\u00e9rables Themes: Redemption - eNotes.com",
+      "match_count": 1,
+      "max_similarity": 85,
+      "matched_segments": [
+        "Valjean\u2019s journey from a hardened criminal to a benevolent factory owner and guardian forms the emotional spine of the novel. However, his quest for redemption is constantly thwarted by Inspector Javert, an unyielding embodiment of the law who views morality in absolute black-and-white terms."
+      ]
+    },
+    {
+      "url": "https://beyondthesestonewalls.com/posts/les-miserables-the-bishop-and-the-redemption-of-jean-valjean",
+      "title": "Les Miserables: The Bishop and the Redemption of Jean Valjean",
+      "match_count": 1,
+      "max_similarity": 75,
+      "matched_segments": [
+        "In Les Miserables, the convict Jean Valjean spent a night at the Bishop's house from which, in his fear and desperation, he stole some silver place settings and fled. Apprehended by police, Jean Valjean was returned to the Bishop's house to answer for his new crime."
+      ]
+    },
+    {
+      "url": "https://morningview.org/law-and-grace-in-les-miserables/",
+      "title": "Law and Grace in \"Les Miserables\" - Morningview Baptist Church",
+      "match_count": 1,
+      "max_similarity": 95,
+      "matched_segments": [
+        "\"But the law that forms his fixation is not the Law of God, the Law ...\" This phrase closely mirrors the original text's description of Javert as a \"legalist\" and reflects the core thematic comparison between grace and legalism."
+      ]
+    },
+    {
+      "url": "https://www.recoveringgrace.org/2013/02/les-miserables-the-struggle-between-legalism-and-grace-part-1/",
+      "title": "Les Miserables: The Struggle between Legalism and Grace \u2013 Part 1",
+      "match_count": 1,
+      "max_similarity": 85,
+      "matched_segments": [
+        "\"It's as though, in Javert\u2019s head, once each person has chosen his or her path, they\u2019re locked in and can\u2019t change their mind\" closely mirrors the sentiment expressed in the original text regarding Javert's rigid adherence to law and morality."
+      ]
+    },
+    {
+      "url": "https://charitysplace.com/legalism-and-grace-in-les-miserables/",
+      "title": "Victor Hugo's Gospel: Exploring Grace and Judgment in Les ...",
+      "match_count": 1,
+      "max_similarity": 95,
+      "matched_segments": [
+        "\"Javert is a man whose life is governed by laws; to him, nothing makes sense outside the law. Either you keep society's rules or you break them. Those who keep ...\" This segment closely paraphrases the original text\u2019s description of Javert\u2019s character and his adherence to legalism.\u201d \u00a0The web snippet contains a substantial portion of the original text\u2019s ideas, although not copied verbatim."
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/June_Rebellion",
+      "title": "June Rebellion - Wikipedia",
+      "match_count": 1,
+      "max_similarity": 25,
+      "matched_segments": []
+    },
+    {
+      "url": "https://www.litcharts.com/lit/les-miserables/themes/love-and-redemption",
+      "title": "Love and Redemption Theme in Les Miserables | LitCharts",
+      "match_count": 1,
+      "max_similarity": 85,
+      "matched_segments": [
+        "In Les Mis\u00e9rables, Jean Valjean is transformed from a hardened criminal into a paragon of virtue. He ultimately sacrifices himself so that his adopted daughter Cosette might attain happiness with Marius, even as it devastates Valjean to \u2018lose\u2019 her to the man she loves."
+      ]
+    },
+    {
+      "url": "https://jamesfboyle.medium.com/universal-dignity-recovering-who-we-really-are-6fcfface38a0",
+      "title": "Universal Dignity: Recovering Who We Really Are | Medium",
+      "match_count": 1,
+      "max_similarity": 90,
+      "matched_segments": [
+        "dignity continues to resonate universally, immortalized through countless adaptations across stage and screen."
+      ]
+    },
+    {
+      "url": "https://www.twowomenchatting.com/post/dignity-in-dying-a-compassionate-conversation-with-dame-prue-leith-and-parliament-s-turning-point",
+      "title": "Dignity in Dying: A Compassionate Conversation with Dame Prue...",
+      "match_count": 1,
+      "max_similarity": 75,
+      "matched_segments": [
+        "universally resonant subject: dignity in dying"
+      ]
+    },
+    {
+      "url": "https://www.geekweek.com/2010/02/20-greatest-stage-to-screen-adaptations.html",
+      "title": "20 Greatest Stage To Screen Adaptations - GeekWeek",
+      "match_count": 1,
+      "max_similarity": 75,
+      "matched_segments": [
+        "dignity continues to resonate universally"
+      ]
+    },
+    {
+      "url": "http://www.personal-view.com/news/articles/3-ways-to-adapt-a-stage-play-for-the-screen",
+      "title": "3 Ways to Adapt a Stage Play for the Screen | Personal View",
+      "match_count": 1,
+      "max_similarity": 75,
+      "matched_segments": [
+        "Adapting a stage play can be challenging, but here are some tips and tricks to keep in mind. ... at some useful tips to approach adapting a stage ..."
+      ]
+    },
+    {
+      "url": "https://www.ipmaa.com/ipm-blog/adapting-from-stage-to-screen",
+      "title": "Adapting from stage to screen - IPM ACTING ACADEMY",
+      "match_count": 1,
+      "max_similarity": 85,
+      "matched_segments": [
+        "Adapting from stage to screen can be an exciting and challenging transition for actors."
+      ]
+    }
+  ],
+  "detailed_matches": [
+    {
+      "chunk_id": 0,
+      "similarity_score": 75,
+      "matched_segment": "However, several alternatives have been used, including The Miserables, The Wretched, The Miserable Ones, The Poor Ones, The Wretched Poor, The Victims, and The ...",
+      "url": "https://en.wikipedia.org/wiki/Les_Mis\u00e9rables",
+      "title": "Les Mis\u00e9rables - Wikipedia"
+    },
+    {
+      "chunk_id": 0,
+      "similarity_score": 85,
+      "matched_segment": "Les Mis\u00e9rables is a novel on an epic scale, moving ...",
+      "url": "https://www.amazon.com/Miserables-Penguin-Classics-Victor-Hugo/dp/0140444300",
+      "title": "Les Miserables (Penguin Classics) - Amazon.com"
+    },
+    {
+      "chunk_id": 0,
+      "similarity_score": 25,
+      "matched_segment": "",
+      "url": "https://www.goodreads.com/en/book/show/24280.Les_Mis_rables",
+      "title": "Les Mis\u00e9rables by Victor Hugo | Goodreads"
+    },
+    {
+      "chunk_id": 0,
+      "similarity_score": 75,
+      "matched_segment": "Valjean\u2019s journey from a hardened criminal to a benevolent factory owner and guardian forms the emotional spine of the novel.",
+      "url": "https://www.enotes.com/topics/les-miserables/questions/hubs/jean-valjeans-moral-transformation-and-redemption",
+      "title": "Jean Valjean's Moral Transformation and Redemption - eNotes.com"
+    },
+    {
+      "chunk_id": 0,
+      "similarity_score": 85,
+      "matched_segment": "Jean Valjean's transformation from a convicted criminal to a compassionate savior is a testament to the power of redemption and second chances.",
+      "url": "https://prezi.com/p/irguchiimhz4/the-redemption-of-jean-valjean/",
+      "title": "The Redemption of Jean Valjean by mohammed kanou on Prezi"
+    },
+    {
+      "chunk_id": 0,
+      "similarity_score": 95,
+      "matched_segment": "\"Jean Valjean shows the theme of redemption to multiple people, including Cosette, throughout Victor Hugo's book, Les Miserables, just like Cosette I have been saved by my father.\"",
+      "url": "https://www.bartleby.com/essay/Jean-Valjean-Redemption-2653F90ABA459BC8",
+      "title": "Jean Valjean Redemption - 926 Words | Bartleby"
+    },
+    {
+      "chunk_id": 0,
+      "similarity_score": 75,
+      "matched_segment": "\"Javert, no first name given in the source novel, is a fictional character and a main antagonist of Victor Hugo's 1862 novel Les Mis\u00e9rables.\"",
+      "url": "https://www.wikiwand.com/EN/Javert",
+      "title": "Javert - Wikiwand"
+    },
+    {
+      "chunk_id": 0,
+      "similarity_score": 90,
+      "matched_segment": "coldhearted in his relentless pursuit of Valjean. See: Heartlessness personification of law\u2019s inexorableness; relentlessly tracks down Valjean.",
+      "url": "https://encyclopedia2.thefreedictionary.com/Inspector+Javert",
+      "title": "Inspector Javert | Article about Inspector Javert by The Free Dictionary"
+    },
+    {
+      "chunk_id": 1,
+      "similarity_score": 85,
+      "matched_segment": "Valjean\u2019s journey from a hardened criminal to a benevolent factory owner and guardian forms the emotional spine of the novel. However, his quest for redemption is constantly thwarted by Inspector Javert, an unyielding embodiment of the law who views morality in absolute black-and-white terms. Their decades-long cat-and-mouse game serves as a brilliant philosophical exploration of grace versus legalism.",
+      "url": "https://en.wikipedia.org/wiki/Jean_Valjean",
+      "title": "Jean Valjean - Wikipedia"
+    },
+    {
+      "chunk_id": 1,
+      "similarity_score": 85,
+      "matched_segment": "Valjean\u2019s journey from a hardened criminal to a benevolent factory owner and guardian forms the emotional spine of the novel. However, his quest for redemption is constantly thwarted by Inspector Javert, an unyielding embodiment of the law who views morality in absolute black-and-white terms.",
+      "url": "https://www.enotes.com/topics/les-miserables/themes/redemption",
+      "title": "Les Mis\u00e9rables Themes: Redemption - eNotes.com"
+    },
+    {
+      "chunk_id": 1,
+      "similarity_score": 75,
+      "matched_segment": "In Les Miserables, the convict Jean Valjean spent a night at the Bishop's house from which, in his fear and desperation, he stole some silver place settings and fled. Apprehended by police, Jean Valjean was returned to the Bishop's house to answer for his new crime.",
+      "url": "https://beyondthesestonewalls.com/posts/les-miserables-the-bishop-and-the-redemption-of-jean-valjean",
+      "title": "Les Miserables: The Bishop and the Redemption of Jean Valjean"
+    },
+    {
+      "chunk_id": 1,
+      "similarity_score": 95,
+      "matched_segment": "\"But the law that forms his fixation is not the Law of God, the Law ...\" This phrase closely mirrors the original text's description of Javert as a \"legalist\" and reflects the core thematic comparison between grace and legalism.",
+      "url": "https://morningview.org/law-and-grace-in-les-miserables/",
+      "title": "Law and Grace in \"Les Miserables\" - Morningview Baptist Church"
+    },
+    {
+      "chunk_id": 1,
+      "similarity_score": 85,
+      "matched_segment": "\"It's as though, in Javert\u2019s head, once each person has chosen his or her path, they\u2019re locked in and can\u2019t change their mind\" closely mirrors the sentiment expressed in the original text regarding Javert's rigid adherence to law and morality.",
+      "url": "https://www.recoveringgrace.org/2013/02/les-miserables-the-struggle-between-legalism-and-grace-part-1/",
+      "title": "Les Miserables: The Struggle between Legalism and Grace \u2013 Part 1"
+    },
+    {
+      "chunk_id": 1,
+      "similarity_score": 95,
+      "matched_segment": "\"Javert is a man whose life is governed by laws; to him, nothing makes sense outside the law. Either you keep society's rules or you break them. Those who keep ...\" This segment closely paraphrases the original text\u2019s description of Javert\u2019s character and his adherence to legalism.\u201d \u00a0The web snippet contains a substantial portion of the original text\u2019s ideas, although not copied verbatim.",
+      "url": "https://charitysplace.com/legalism-and-grace-in-les-miserables/",
+      "title": "Victor Hugo's Gospel: Exploring Grace and Judgment in Les ..."
+    },
+    {
+      "chunk_id": 1,
+      "similarity_score": 25,
+      "matched_segment": "",
+      "url": "https://en.wikipedia.org/wiki/June_Rebellion",
+      "title": "June Rebellion - Wikipedia"
+    },
+    {
+      "chunk_id": 2,
+      "similarity_score": 85,
+      "matched_segment": "In Les Mis\u00e9rables, Jean Valjean is transformed from a hardened criminal into a paragon of virtue. He ultimately sacrifices himself so that his adopted daughter Cosette might attain happiness with Marius, even as it devastates Valjean to \u2018lose\u2019 her to the man she loves.",
+      "url": "https://www.litcharts.com/lit/les-miserables/themes/love-and-redemption",
+      "title": "Love and Redemption Theme in Les Miserables | LitCharts"
+    },
+    {
+      "chunk_id": 3,
+      "similarity_score": 90,
+      "matched_segment": "dignity continues to resonate universally, immortalized through countless adaptations across stage and screen.",
+      "url": "https://jamesfboyle.medium.com/universal-dignity-recovering-who-we-really-are-6fcfface38a0",
+      "title": "Universal Dignity: Recovering Who We Really Are | Medium"
+    },
+    {
+      "chunk_id": 3,
+      "similarity_score": 75,
+      "matched_segment": "universally resonant subject: dignity in dying",
+      "url": "https://www.twowomenchatting.com/post/dignity-in-dying-a-compassionate-conversation-with-dame-prue-leith-and-parliament-s-turning-point",
+      "title": "Dignity in Dying: A Compassionate Conversation with Dame Prue..."
+    },
+    {
+      "chunk_id": 3,
+      "similarity_score": 75,
+      "matched_segment": "dignity continues to resonate universally",
+      "url": "https://www.geekweek.com/2010/02/20-greatest-stage-to-screen-adaptations.html",
+      "title": "20 Greatest Stage To Screen Adaptations - GeekWeek"
+    },
+    {
+      "chunk_id": 3,
+      "similarity_score": 75,
+      "matched_segment": "Adapting a stage play can be challenging, but here are some tips and tricks to keep in mind. ... at some useful tips to approach adapting a stage ...",
+      "url": "http://www.personal-view.com/news/articles/3-ways-to-adapt-a-stage-play-for-the-screen",
+      "title": "3 Ways to Adapt a Stage Play for the Screen | Personal View"
+    },
+    {
+      "chunk_id": 3,
+      "similarity_score": 85,
+      "matched_segment": "Adapting from stage to screen can be an exciting and challenging transition for actors.",
+      "url": "https://www.ipmaa.com/ipm-blog/adapting-from-stage-to-screen",
+      "title": "Adapting from stage to screen - IPM ACTING ACADEMY"
+    }
+  ]
+}
