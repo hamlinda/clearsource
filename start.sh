@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Networked Plagiarism Detection Service Startup Script
+# ClearSource Startup Script
 # Safe against PyO3 compilation warnings on newer Python runtimes
 
 set -e
@@ -9,7 +9,7 @@ WORKSPACE_DIR="/home/dlh/dlhdev/plagarism"
 cd "$WORKSPACE_DIR"
 
 echo "=================================================="
-echo "Starting Plagiarism Detection Service Setup..."
+echo "Starting ClearSource Setup..."
 echo "=================================================="
 
 # 1. Virtual Environment Setup
@@ -69,6 +69,12 @@ echo "Backend Server is running in background with PID: $NEW_PID"
 echo "Frontend Server is running in background with PID: $FRONTEND_PID"
 echo "Log files: backend.log, frontend/frontend.log"
 echo "--------------------------------------------------"
+# Get the local IP address
+LOCAL_IP=$(hostname -I | awk '{print $1}')
+if [ -z "$LOCAL_IP" ]; then
+    LOCAL_IP="127.0.0.1"
+fi
+
 echo "🌐 Open your browser and navigate to:"
-echo "   http://<YOUR_IP_ADDRESS>:3000"
+echo "   http://$LOCAL_IP:4000"
 echo "=================================================="

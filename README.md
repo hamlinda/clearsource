@@ -1,4 +1,4 @@
-# Networked Plagiarism Detection Service (No Docker)
+# ClearSource (No Docker)
 
 A privacy-preserving, local-first plagiarism detection service powered by a multi-agent system. The backend is written in Python (Flask) and integrates with a networked Ollama instance to perform semantic text chunking, keyword search generation, embedding comparison, and LLM plagiarism reasoning. Web reference searches are executed natively via the `duckduckgo-search` library, eliminating the need for Docker or containerized search engine services.
 
@@ -34,8 +34,8 @@ The service leverages a class-based multi-agent workflow that coordinates sequen
 Configure your local network environment by editing the `.env` file:
 ```ini
 # FastAPI/Flask server host and port
-API_HOST=127.0.0.1
-API_PORT=8000
+API_HOST=0.0.0.0
+API_PORT=4001
 
 # Networked Ollama endpoint (change localhost to local IP if hosted on another subnet node)
 OLLAMA_BASE_URL=http://localhost:11434
@@ -57,7 +57,7 @@ Use the provided startup and shutdown scripts to control the application backgro
 ./shutdown.sh
 ```
 
-Once running, navigate your web browser to **`http://127.0.0.1:8000`** to access the dashboard.
+Once running, navigate your web browser to **`http://<YOUR_IP_ADDRESS>:4000`** to access the dashboard.
 
 ---
 

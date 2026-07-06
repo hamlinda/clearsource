@@ -1,12 +1,12 @@
 #!/bin/bash
 
-# Networked Plagiarism Detection Service Shutdown Script
+# ClearSource Shutdown Script
 
 WORKSPACE_DIR="/home/dlh/dlhdev/plagarism"
 cd "$WORKSPACE_DIR"
 
 echo "=================================================="
-echo "Shutting down Plagiarism Detection Service..."
+echo "Shutting down ClearSource..."
 echo "=================================================="
 
 if [ -f "server.pid" ]; then

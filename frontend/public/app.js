@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
   // Configurable backend URL for decoupled architecture
-  const API_BASE_URL = window.API_BASE_URL || "http://127.0.0.1:8004";
+  const API_BASE_URL = window.API_BASE_URL || (window.location.protocol + "//" + window.location.hostname + ":4001");
 
   // DOM Elements
   const dropZone = document.getElementById("drop-zone");

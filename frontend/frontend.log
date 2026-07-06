@@ -1,5 +1,32 @@
 
 > plagiarism-frontend@1.0.0 start
-> serve public -p 3000
+> serve public -p 4000
 
- INFO  Accepting connections at http://localhost:36909
+ INFO  Accepting connections at http://localhost:36803 HTTP  7/6/2026 9:44:37 AM 10.0.0.62 GET /
+ HTTP  7/6/2026 9:44:37 AM 10.0.0.62 Returned 200 in 18 ms
+ HTTP  7/6/2026 9:44:37 AM 10.0.0.62 GET /style.css
+ HTTP  7/6/2026 9:44:37 AM 10.0.0.62 Returned 200 in 2 ms
+ HTTP  7/6/2026 9:44:37 AM 10.0.0.62 GET /app.js
+ HTTP  7/6/2026 9:44:37 AM 10.0.0.62 Returned 200 in 2 ms
+ HTTP  7/6/2026 9:44:37 AM 10.0.0.62 GET /favicon.ico
+ HTTP  7/6/2026 9:44:37 AM 10.0.0.62 Returned 404 in 2 ms
+ HTTP  7/6/2026 9:47:00 AM 10.0.0.62 GET /
+ HTTP  7/6/2026 9:47:00 AM 10.0.0.62 Returned 200 in 1 ms
+ HTTP  7/6/2026 9:47:03 AM 10.0.0.62 GET /
+ HTTP  7/6/2026 9:47:03 AM 10.0.0.62 Returned 200 in 0 ms
+ HTTP  7/6/2026 9:47:03 AM 10.0.0.62 GET /style.css
+ HTTP  7/6/2026 9:47:03 AM 10.0.0.62 Returned 200 in 1 ms
+ HTTP  7/6/2026 9:47:03 AM 10.0.0.62 GET /app.js
+ HTTP  7/6/2026 9:47:03 AM 10.0.0.62 Returned 200 in 2 ms
+ HTTP  7/6/2026 9:47:04 AM 10.0.0.62 GET /favicon.ico
+ HTTP  7/6/2026 9:47:04 AM 10.0.0.62 Returned 404 in 1 ms
+ HTTP  7/6/2026 9:47:29 AM 10.0.0.62 GET /
+ HTTP  7/6/2026 9:47:29 AM 10.0.0.62 Returned 200 in 1 ms
+ HTTP  7/6/2026 9:47:59 AM 10.0.0.62 GET /
+ HTTP  7/6/2026 9:47:59 AM 10.0.0.62 Returned 200 in 1 ms
+ HTTP  7/6/2026 9:48:29 AM 10.0.0.62 GET /
+ HTTP  7/6/2026 9:48:29 AM 10.0.0.62 Returned 200 in 1 ms
+ HTTP  7/6/2026 9:49:00 AM 10.0.0.62 GET /
+ HTTP  7/6/2026 9:49:00 AM 10.0.0.62 Returned 200 in 0 ms
+ HTTP  7/6/2026 9:49:30 AM 10.0.0.62 GET /
+ HTTP  7/6/2026 9:49:30 AM 10.0.0.62 Returned 200 in 1 ms

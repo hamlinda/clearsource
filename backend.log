@@ -1,17 +1,30 @@
-2026-07-05 07:07:34,195 [INFO] backend.engine.agents.orchestrator: Background orchestrator worker thread started.
-2026-07-05 07:07:34,196 [INFO] __main__: Starting server on 0.0.0.0:8004
+2026-07-06 09:44:28,228 [INFO] backend.engine.agents.orchestrator: Background orchestrator worker thread started.
+2026-07-06 09:44:28,230 [INFO] __main__: Starting server on 0.0.0.0:4001
  * Serving Flask app 'app'
  * Debug mode: off
-2026-07-05 07:07:34,199 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+2026-07-06 09:44:28,236 [INFO] werkzeug: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
  * Running on all addresses (0.0.0.0)
- * Running on http://127.0.0.1:8004
- * Running on http://10.0.0.200:8004
-2026-07-05 07:07:34,199 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
-2026-07-05 07:07:57,990 [INFO] werkzeug: 127.0.0.1 - - [05/Jul/2026 07:07:57] "HEAD /api/jobs HTTP/1.1" 200 -
-2026-07-05 07:08:15,123 [INFO] werkzeug: 10.0.0.62 - - [05/Jul/2026 07:08:15] "GET /api/jobs HTTP/1.1" 200 -
-2026-07-05 07:09:15,133 [INFO] werkzeug: 10.0.0.62 - - [05/Jul/2026 07:09:15] "GET /api/jobs HTTP/1.1" 200 -
-2026-07-05 07:10:15,119 [INFO] werkzeug: 10.0.0.62 - - [05/Jul/2026 07:10:15] "GET /api/jobs HTTP/1.1" 200 -
-2026-07-05 07:11:15,115 [INFO] werkzeug: 10.0.0.62 - - [05/Jul/2026 07:11:15] "GET /api/jobs HTTP/1.1" 200 -
-2026-07-05 07:12:15,127 [INFO] werkzeug: 10.0.0.62 - - [05/Jul/2026 07:12:15] "GET /api/jobs HTTP/1.1" 200 -
-2026-07-05 07:13:15,127 [INFO] werkzeug: 10.0.0.62 - - [05/Jul/2026 07:13:15] "GET /api/jobs HTTP/1.1" 200 -
-2026-07-05 07:14:15,130 [INFO] werkzeug: 10.0.0.62 - - [05/Jul/2026 07:14:15] "GET /api/jobs HTTP/1.1" 200 -
+ * Running on http://127.0.0.1:4001
+ * Running on http://10.0.0.200:4001
+2026-07-06 09:44:28,236 [INFO] werkzeug: [33mPress CTRL+C to quit[0m
+2026-07-06 09:44:37,779 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:44:37] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:44:37,787 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:44:37] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:44:42,784 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:44:42] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:44:48,611 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:44:48] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:44:53,635 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:44:53] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:44:58,609 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:44:58] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:45:03,613 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:45:03] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:45:08,609 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:45:08] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:45:13,606 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:45:13] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:45:18,613 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:45:18] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:45:23,609 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:45:23] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:45:28,617 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:45:28] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:45:33,614 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:45:33] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:45:38,614 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:45:38] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:45:43,614 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:45:43] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:46:14,615 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:46:14] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:47:03,701 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:47:03] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:47:03,707 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:47:03] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:47:14,626 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:47:14] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:48:14,625 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:48:14] "GET /api/jobs HTTP/1.1" 200 -
+2026-07-06 09:49:14,619 [INFO] werkzeug: 10.0.0.62 - - [06/Jul/2026 09:49:14] "GET /api/jobs HTTP/1.1" 200 -

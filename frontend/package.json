@@ -1,10 +1,10 @@
 {
   "name": "plagiarism-frontend",
   "version": "1.0.0",
-  "description": "Independent frontend for the Plagiarism Detection Service",
+  "description": "Independent frontend for ClearSource",
   "scripts": {
-    "start": "serve public -p 3000",
-    "dev": "serve public -p 3000"
+    "start": "serve public -p 4000",
+    "dev": "serve public -p 4000"
   },
   "dependencies": {
     "serve": "^14.2.6"
